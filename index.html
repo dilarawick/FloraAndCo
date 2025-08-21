@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora & Co.</title>
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<!-- Header Section Starts -->
+<header>
+    <input type="checkbox" id="toggler">
+    <label for="toggler" class="fas fa-bars"></label>
+
+    <!-- Logo -->
+    <a href="#" class="logo">Flora & Co<span>.</span></a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#review">Review</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Icons -->
+    <div class="icons">
+        <a href="#" class="fas fa-heart"> Wishlist</a>
+        <a href="#" class="fas fa-shopping-cart"> Check-out</a>
+        <a href="login.html" target="_blank" class="fas fa-user" id="login-link"> Log in</a>
+        <a href="#" class="fas fa-user" id="user-icon" style="display:none;"> User</a>
+    </div>
+</header>
+<script>
+  // Show user icon if logged in, otherwise show login button
+  var loginLink = document.getElementById('login-link');
+  var userIcon = document.getElementById('user-icon');
+  if (localStorage.getItem('isLoggedIn') === 'true') {
+    if (loginLink && userIcon) {
+      loginLink.style.display = 'none';
+      userIcon.style.display = 'inline-block';
+    }
+  } else {
+    if (loginLink && userIcon) {
+      loginLink.style.display = 'inline-block';
+      userIcon.style.display = 'none';
+    }
+  }
+</script>
+<script>
+  // Show user icon if logged in
+  if (localStorage.getItem('isLoggedIn') === 'true') {
+    var loginLink = document.getElementById('login-link');
+    var userIcon = document.getElementById('user-icon');
+    if (loginLink && userIcon) {
+      loginLink.style.display = 'none';
+      userIcon.style.display = 'inline-block';
+    }
+  }
+</script>
+<!-- Header Section Ends -->
+
+<!-- Home Section Starts -->
+<section class="home" id="home">
+    <div class="content">
+        <h1>Welcome to Flora & Co.</h1>
+        <p>Delivering smiles,one petal at a time</p>
+        <a href="#" class="btn">Shop now</a>
+    </div>
+</section>
+<!-- Home Section Ends -->
+
+<!-- About Section Starts -->
+<section class="about" id="about">
+    <h1 class="heading"><span>About</span> Us</h1>
+    <div class="row">
+        <div class="video-container">
+            <!-- Display GIF Here -->
+            <video src="17285100-hd_1920_1080_24fps.mp4" loop autoplay muted></video>
+            <h3>Best Flower Seller</h3>
+        </div>
+        <div class="content">
+            <h3>Why Choose Us?</h3><p>Discover the beauty of fresh, elegant blooms at Flora & Co., your trusted online flower shop. We carefully source the finest flowers from across the country, 
+            bringing you a stunning selection of roses, lilies, orchids,and more each handpicked for their unmatched quality and charm. Whether you're celebrating a special occasion or brightening someone's day, Flora & Co. ensures every bouquet is a masterpiece of natural beauty. 
+            With our seamless online ordering and swift delivery, let us make your moments unforgettable with flowers as exquisite as your sentiments. Choose "Flora & Co.", where every petal tells a story</p>
+            <a href="#" class="btn">Learn More</a>
+        </div>
+    </div>
+</section>
+<!-- About Section Ends -->
+
+<!-- Icons Section Starts -->
+<section class="icons-container">
+
+    <div class="icons">
+        <img src="https://cdn-icons-png.flaticon.com/512/2331/2331970.png" alt="Free Delivery">
+        <div class="info">
+            <h3>Free Delivery</h3>
+            <span>On all orders</span>
+        </div>
+    </div>
+
+    <div class="icons">
+        <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png" alt="Returns">
+        <div class="info">
+            <h3>10 Days Returns</h3>
+            <span>Money back guarantee</span>
+        </div>
+    </div>
+
+    <div class="icons">
+        <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png" alt="Offers">
+        <div class="info">
+            <h3>Offers & Gifts</h3>
+            <span>On all orders</span>
+        </div>
+    </div>
+
+    <div class="icons">
+        <img src="atm-card.png" alt="Secure Payments">
+        <div class="info">
+            <h3>Secure Payments</h3>
+            <span>Protected by PayPal</span>
+        </div>
+    </div>
+</section>
+<!-- Icons Section Ends -->
+
+<!--products section starts-->
+
+  <section class="products" id="products">
+   <h1 class="heading">Latest<span> products</span></h1> 
+<div class="box-container">
+
+<div class="box">
+    <span class="discount">10% off</span>
+    <div class="image">
+        <img src="1.png" alt="">
+        <div class="icons">
+         <a href="#" class="fas fa-heart"></a>
+         <a href="#" class="cart-btn">Add to cart</a>
+         <a href="#" class="fas fa-share"></a>
+    </div>
+</div>
+   <div class="content">
+    <h3>Red roses</h3>
+    <div class="price">Rs. 22 500 <span>Rs. 25 000</span></div>
+</div>
+</div>
+
+   <div class="box">
+    <span class="discount">15% off</span>
+    <div class="image">
+        <img src="2.png" alt="">
+        <div class="icons">
+         <a href="#" class="fas fa-heart"></a>
+         <a href="#" class="cart-btn">Add to cart</a>
+         <a href="#" class="fas fa-share"></a>
+    </div>
+   </div>
+   <div class="content">
+    <h3>Tulips</h3>
+    <div class="price">Rs. 4250<span> Rs. 5000</span></div>
+</div></div>
+
+   <div class="box">
+    <span class="discount">10% off</span>
+    <div class="image">
+        <img src="3.png" alt="">
+        <div class="icons">
+         <a href="#" class="fas fa-heart"></a>
+         <a href="#" class="cart-btn">Add to cart</a>
+         <a href="#" class="fas fa-share"></a>
+    </div>
+   </div>
+   <div class="content">
+    <h3>White lilies</h3>
+    <div class="price">Rs. 5400<span>Rs. 6000</span></div>
+</div></div>
+
+   <div class="box">
+    <span class="discount">10% off</span>
+    <div class="image">
+        <img src="4.png" alt="">
+        <div class="icons">
+         <a href="#" class="fas fa-heart"></a>
+         <a href="#" class="cart-btn">Add to cart</a>
+         <a href="#" class="fas fa-share"></a>
+    </div>
+   </div>
+   <div class="content">
+    <h3>Mega bouquet</h3>
+    <div class="price">Rs. 7650<span>Rs. 8500</span></div>
+</div></div>
+
+   <div class="box">
+    <span class="discount">10% off</span>
+    <div class="image">
+        <img src="5.png" alt="">
+        <div class="icons">
+         <a href="#" class="fas fa-heart"></a>
+         <a href="#" class="cart-btn">Add to cart</a>
+         <a href="#" class="fas fa-share"></a>
+    </div>
+   </div>
+   <div class="content">
+    <h3>White and Red roses</h3>
+    <div class="price">Rs. 8550<span>Rs. 9500</span></div>
+</div></div>
+
+   <div class="box">
+    <span class="discount">10% off</span>
+    <div class="image">
+        <img src="6.png" alt="">
+        <div class="icons">
+         <a href="#" class="fas fa-heart"></a>
+         <a href="#" class="cart-btn">Add to cart</a>
+         <a href="#" class="fas fa-share"></a>
+    </div>
+   </div>
+   <div class="content">
+    <h3>Yellow roses</h3>
+    <div class="price">Rs. 9450<span>Rs. 10 500</span></div>
+</div></div>
+
+   <div class="box">
+    <span class="discount">10% off</span>
+    <div class="image">
+        <img src="7.png" alt="">
+        <div class="icons">
+         <a href="#" class="fas fa-heart"></a>
+         <a href="#" class="cart-btn">Add to cart</a>
+         <a href="#" class="fas fa-share"></a>
+    </div>
+   </div>
+   <div class="content">
+    <h3>Sunflowers</h3>
+    <div class="price">Rs. 8550<span>Rs. 9500</span></div>
+</div> 
+</div>
+
+<div class="box">
+    <span class="discount">10% off</span>
+    <div class="image">
+        <img src="8.png" alt="">
+        <div class="icons">
+         <a href="#" class="fas fa-heart"></a>
+         <a href="#" class="cart-btn">Add to cart</a>
+         <a href="#" class="fas fa-share"></a>
+    </div>
+   </div>
+   <div class="content">
+    <h3>For her</h3>
+    <div class="price">Rs. 4500<span>Rs. 5000</span></div>
+</div> 
+</div>
+<div class="box">
+    <span class="discount">10% off</span>
+    <div class="image">
+        <img src="9.png" alt="">
+        <div class="icons">
+         <a href="#" class="fas fa-heart"></a>
+         <a href="#" class="cart-btn">Add to cart</a>
+         <a href="#" class="fas fa-share"></a>
+    </div>
+   </div>
+   <div class="content">
+    <h3>Mothers` day special</h3>
+    <div class="price">Rs. 8550<span>Rs. 9500</span></div>
+</div> 
+</div>
+
+</div>
+
+  
+  </section>
+<!--review section start from here-->
+<section class="review" id="review">
+    <h1 class="heading">Customer`s <span> Reviews</span></h1>
+
+    <div class="box-container">
+        <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>Blossom’s bouquets are truly works of art. I love how they source flowers from all over the country. My sunflower bouquet brightened up my entire week!</p>
+        <div class="user">
+            <img src="img11.png">
+             <div class="user-info">
+                <h3>KS Perera</h3>
+                <span>Happy customer</span>
+             </div>
+        </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box-container">
+        <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>“Absolutely stunning flowers!”
+            Blossom exceeded my expectations! The bouquet I ordered arrived fresh and looked even better than the pictures. My mom loved her birthday surprise. Highly recommend!
+            </p>
+        <div class="user">
+            <img src="hpw.jpg">
+             <div class="user-info">
+                <h3>Sarah Jayasinghe.</h3>
+                <span>Happy customer</span>
+             </div>
+        </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box-container">
+        <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>I’ve used Blossom several times, and they never disappoint. Their flowers are always fresh, and the delivery is right on time. Perfect for any occasion!</p>
+        <div class="user">
+            <img src="hpw.jpg">
+             <div class="user-info">
+                <h3>Nethmi R.</h3>
+                <span>Happy customer</span>
+             </div>
+        </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+</section>
+<!--contact section-->
+<section class="contact" id="contact">
+    <h1 class="heading"> <span>Contact</span> Us</h1>
+    <div class="row">
+
+        <form action="">
+            <input type="text" placeholder="name" class="box">
+            <input type="email" placeholder="email" class="box">
+            <input type="number" placeholder="number" class="box">
+            <textarea name="" class="box" placeholder="message" id="" cols="30" rows="10"></textarea>
+            <input type="submit" value="send message" class="btn">
+
+        </form>
+     <div class="image">
+        <img src="mdf.jpg" >
+     </div>
+
+    </div>
+</section>
+
+<!--footer section-->
+<section class="footer">
+    <div class="box-container">
+
+        <div class="box">
+            <h3>Quick links</h3>
+            <a href="#">home</a>
+            <a href="#">about</a>
+            <a href="#">products</a>
+            <a href="#">review</a>
+            <a href="#">contact</a>
+
+        </div>
+
+        <div class="box">
+            <h3>Extra links</h3>
+            <a href="#">my account</a>
+            <a href="#">my order</a>
+            <a href="#">my favourite</a>
+        </div>
+
+        <div class="box">
+            <h3>Contact info</h3>
+            <a href="#">070 5632254</a>
+            <a href="#">011 2 567932</a>
+            <a href="#">floraandco@gmail.com</a>
+            <img src="cr.png">
+        </div>
+    </div>
+ <div class="credit">Created by<span> Nadithya</span> | all rights reserved.</div>
+</section>
+</body>
+</html>
